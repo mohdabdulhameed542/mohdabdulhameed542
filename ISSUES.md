@@ -22,13 +22,8 @@
 - Each status matches the limitations section of the linked README.
 - The table still fits on one screen at 1280 pixels wide.
 
-## Group the table by platform
+## Link one proof artifact per Where to start row
 
-**Labels:** `good first issue`, `documentation`
+Only the EntraAudit row links a sample. Add one link per row in "Where to start" to something a reader can open without running code: a sample report, a policy JSON file, a KQL query or a Terraform example.
 
-**Description:** Split the repository table into Microsoft, other identity providers and cloud, and agent identity, so readers can find a platform quickly.
-
-**Acceptance criteria:**
-
-- Every repository appears in exactly one group.
-- No repository is dropped from the table.
+Done when each of the five rows has one such link and it resolves.
