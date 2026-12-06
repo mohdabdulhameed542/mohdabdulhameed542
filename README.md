@@ -16,7 +16,7 @@ I also build infrastructure for software agents, and most of my current work sit
 ### Where to start
 
 | Repo | What it is |
-|---|---|
+| --- | --- |
 | [entra-conditional-access-as-code](https://github.com/mohdabdulhameed542/entra-conditional-access-as-code) | Persona-based Conditional Access baseline in JSON, with a PowerShell module to export, diff, deploy report-only and detect drift. |
 | [entra-identity-threat-hunting](https://github.com/mohdabdulhameed542/entra-identity-threat-hunting) | KQL and Sigma detections for token theft, device code phishing, AiTM, MFA fatigue, consent abuse and PIM misuse, mapped to ATT&CK, with sample events. |
 | [EntraAudit](https://github.com/mohdabdulhameed542/EntraAudit) | Read-only Microsoft Entra ID audit module: 17 checks across accounts, apps, PIM, Conditional Access, devices and external collaboration, with HTML, CSV and JSON reports and a run-to-run delta. |
