@@ -21,9 +21,3 @@
 
 - Each status matches the limitations section of the linked README.
 - The table still fits on one screen at 1280 pixels wide.
-
-## Link one proof artifact per Where to start row
-
-Only the EntraAudit row links a sample. Add one link per row in "Where to start" to something a reader can open without running code: a sample report, a policy JSON file, a KQL query or a Terraform example.
-
-Done when each of the five rows has one such link and it resolves.
