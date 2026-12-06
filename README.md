@@ -19,7 +19,7 @@ I also build infrastructure for software agents, and most of my current work sit
 |---|---|
 | [entra-conditional-access-as-code](https://github.com/mohdabdulhameed542/entra-conditional-access-as-code) | Persona-based Conditional Access baseline in JSON, with a PowerShell module to export, diff, deploy report-only and detect drift. |
 | [entra-identity-threat-hunting](https://github.com/mohdabdulhameed542/entra-identity-threat-hunting) | KQL and Sigma detections for token theft, device code phishing, AiTM, MFA fatigue, consent abuse and PIM misuse, mapped to ATT&CK, with sample events. |
-| [entra-tenant-hygiene](https://github.com/mohdabdulhameed542/entra-tenant-hygiene) | Read-only Graph audit: stale and guest accounts, expiring app credentials, over-privileged apps, unused PIM roles, legacy auth, weak MFA methods. |
+| [EntraAudit](https://github.com/mohdabdulhameed542/EntraAudit) | Read-only Microsoft Entra ID audit module: 17 checks across accounts, apps, PIM, Conditional Access, devices and external collaboration, with HTML, CSV and JSON reports and a run-to-run delta. |
 | [ai-agent-identity](https://github.com/mohdabdulhameed542/ai-agent-identity) | How agents and workloads should authenticate: workload identity federation, managed identities, OAuth for MCP, token scoping, and a threat model. |
 | [llm-gateway](https://github.com/mohdabdulhameed542/llm-gateway) | Local OpenAI-compatible gateway that routes by task and budget, blocks secrets and PII before egress, and keeps an audit log. |
 | [agent-harness](https://github.com/mohdabdulhameed542/agent-harness) | Lead/worker orchestration with parallel batches, a review gate, escalation, per-task budgets and redaction. |
